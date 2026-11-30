@@ -41,7 +41,7 @@ order by avg_total,revenue desc;
 select item_purchased, ROUND(100.0 * SUM(CASE WHEN discount_applied = 'Yes' THEN 1 ELSE 0 END)/COUNT(*),2) as discount_rate
 from customer
 group by item_purchased
-order by discount_rate
+order by discount_rate desc
 limit 5;
 
 -- Q7. Segment customers into New, Returning, and Loyal based on their total number of previous purchases, and show the count of each segment. 
